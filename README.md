@@ -1,17 +1,29 @@
-# Coding agent evaluation samples
-**[Read the three systems case studies](CASE_STUDIES.md)** · Run `python3 -B evaluate_systems.py` to compare reference and flawed implementations across 300 synthetic scenarios covering cache isolation, resource allocation and scheduling.
+# Coding agent evaluation benchmarks
 
-## Three introductory benchmarks
+Six runnable exercises in Python, SQLite and command-line testing. Each pairs a working solution with an incomplete implementation to show which defects the grader catches.
 
-Three runnable examples of how a plausible patch can pass routine tests and still fail the task. Each directory contains a candidate prompt, a buggy starter, an incomplete fix, a reference implementation and public behavioral tests. All examples use synthetic data and were developed with AI assistance. They contain no client tasks or private grading material.
+**[Start with the scheduling case study](CASE_STUDIES.md#3-observatory-planning)** · A greedy scheduler passes 90 of 100 scenarios. An exhaustive checker catches the remaining ten, including a tie where the cheaper-looking choice requires an extra observation.
 
-## Run the nine checks
+## Systems evaluation
 
-From this directory, use Python 3.10+ with SQLite 3.25+ and no third-party dependencies.
+| Case study | Failure under test | Reference | Flawed implementation |
+|---|---|---:|---:|
+| [Publishing cache](CASE_STUDIES.md#1-publishing-cache) | A cached answer leaks across workspaces | 100/100 | 12/100 |
+| [Warehouse replay](CASE_STUDIES.md#2-warehouse-replay) | A legal placement changes unnecessarily | 100/100 | 40/100 |
+| [Observatory planning](CASE_STUDIES.md#3-observatory-planning) | A local choice misses the global optimum | 100/100 | 90/100 |
+
+Run both suites from the repository root with Python 3.10+ and SQLite 3.25+. No third-party packages are required.
 
 ```sh
+python3 -B evaluate_systems.py
 python3 -B verify.py
 ```
+
+[Case studies and methodology](CASE_STUDIES.md) · [Starter code](candidate.py) · [Reference implementations](systems.py) · [Independent checks](evaluate_systems.py)
+
+## Regression testing
+
+Each directory includes a task brief, a buggy starter, a partial fix, a reference implementation and public behavioral tests. The table shows the result of running each implementation against its test suite.
 
 | Task | Starter | Partial fix | Reference | What exposes the partial fix |
 |---|---:|---:|---:|---|

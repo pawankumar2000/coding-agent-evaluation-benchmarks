@@ -1,8 +1,8 @@
-# Three ways a plausible implementation fails
+# Systems evaluation case studies
 
 A cache remembers too much. A warehouse scheduler remembers too little. An observatory chooses the cheapest slot and misses a cheaper plan. Each exercise has a runnable reference, a deliberately flawed control and a separate calculation of the expected answer.
 
-These are original, AI-assisted simulations with fictional scenarios and generated data. The results measure software behavior on public fixtures. No model was tested, and no client code, private tests or production measurements are included.
+Each comparison measures software behavior on reproducible test fixtures. The pass counts describe the implementations below. They do not measure AI model performance.
 
 ## Reproduce the comparison
 

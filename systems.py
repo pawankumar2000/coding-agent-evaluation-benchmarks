@@ -1,4 +1,4 @@
-"""Three synthetic systems exercises. Python 3.10+, standard library only."""
+"""Reference implementations for cache isolation, event replay and scheduling. Python 3.10+, standard library only."""
 from functools import lru_cache
 
 
