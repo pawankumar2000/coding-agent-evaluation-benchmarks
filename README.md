@@ -1,4 +1,7 @@
 # Coding agent evaluation samples
+**[Read the three systems case studies](CASE_STUDIES.md)** · Run `python3 -B evaluate_systems.py` to compare reference and flawed implementations across 300 synthetic scenarios covering cache isolation, resource allocation and scheduling.
+
+## Three introductory benchmarks
 
 Three runnable examples of how a plausible patch can pass routine tests and still fail the task. Each directory contains a candidate prompt, a buggy starter, an incomplete fix, a reference implementation and public behavioral tests. All examples use synthetic data and were developed with AI assistance. They contain no client tasks or private grading material.
 
